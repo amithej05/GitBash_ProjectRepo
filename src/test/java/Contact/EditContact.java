@@ -7,5 +7,6 @@ public class EditContact {
 	@Test
 	public void m3() {
 		System.out.println("--m4--");
+		System.out.println("contacts");
 	}
 }
